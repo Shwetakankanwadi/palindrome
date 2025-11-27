@@ -1,5 +1,4 @@
 import sys
-t
 if len(sys.argv) == 2:
     text = sys.argv[1]
 else:
